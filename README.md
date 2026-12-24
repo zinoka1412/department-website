@@ -30,3 +30,10 @@
 | 2 | `[ชื่อ-นามสกุล สมาชิกคนที่ 2]` | `@username2` | พัฒนาหน้าข้อมูลหลักสูตร (`course.html`) | `feature-course` |
 | 3 | `[ชื่อ-นามสกุล สมาชิกคนที่ 3]` | `@username3` | พัฒนาหน้ากิจกรรม/ข่าวสาร (`activities.html`) | `feature-activities` |
 | 4 | `[ชื่อ-นามสกุล สมาชิกคนที่ 4]` | `@username4` | ทดสอบระบบและจัดทำ `README.md` | `test-website` |
+
+## รายการตรวจสอบและทดสอบระบบ (Checklist)
+- [x] ตรวจสอบโครงสร้าง Repository และ Branch ทั้ง 4 สาย (`feature-home`, `feature-course`, `feature-activities`, `test-website`)
+- [ ] ทดสอบลิงก์เมนูนำทางระหว่าง `index.html`, `course.html`, `activities.html`
+- [ ] ตรวจสอบการแสดงผลบนหน้าจอขนาดปกติและมือถือ (Responsive)
+- [ ] อัปเดตชื่อ-นามสกุลและ GitHub Username ของสมาชิกทุกคนให้ครบถ้วน
+
