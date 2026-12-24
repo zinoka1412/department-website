@@ -34,7 +34,7 @@
 | 5 | ชาคริต ชูชุมศรี | `[รอเพิ่ม Username]` | พัฒนาหน้าติดต่อแผนกวิชา (`contact.html`) | `feature-contact` |
 
 ## รายการตรวจสอบและทดสอบระบบ (Checklist)
-- [x] ตรวจสอบโครงสร้าง Repository และ Branch ทั้ง 5 สาย (`feature-home`, `feature-course`, `feature-activities`, `test-website`, `feature-contact`)
+- [o] ตรวจสอบโครงสร้าง Repository และ Branch ทั้ง 5 สาย (`feature-home`, `feature-course`, `feature-activities`, `test-website`, `feature-contact`)
 - [ ] ทดสอบลิงก์เมนูนำทางระหว่าง `index.html`, `course.html`, `activities.html`, `contact.html`
 - [ ] ตรวจสอบการแสดงผลบนหน้าจอขนาดปกติและมือถือ (Responsive)
 - [ ] อัปเดต GitHub Username ของสมาชิกทุกคนให้ครบถ้วน
