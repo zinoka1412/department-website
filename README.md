@@ -31,4 +31,4 @@
 | 2 | พราวพรรณราย วุ่นแสง | `[รอเพิ่ม Username]` | พัฒนาหน้าข้อมูลหลักสูตร (`course.html`) | `feature-course` |
 | 3 | สุขณัฏฐา รักตะสิงห์ | `[รอเพิ่ม Username]` | พัฒนาหน้ากิจกรรม/ข่าวสาร (`activities.html`) | `feature-activities` |
 | 4 | บุญทวี สุขเสน | `[รอเพิ่ม Username]` | ทดสอบระบบและจัดทำ `README.md` | `test-website` |
-| 5 | ชาคริต ชูชุมศรี | `[รอเพิ่ม Username]` | พัฒนาหน้าติดต่อแผนกวิชา (`contact.html`) | `feature-contact` |
+| 5 | ชาคริต ชูชุมศรี | `[@68219010003-art]` | พัฒนาหน้าติดต่อแผนกวิชา (`contact.html`) | `feature-contact` |
