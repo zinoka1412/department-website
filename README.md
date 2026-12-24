@@ -28,13 +28,7 @@
 | ลำดับ | ชื่อ - นามสกุล | GitHub Username | บทบาท / หน้าที่ | Branch |
 | :---: | :--- | :--- | :--- | :--- |
 | 1 | นายศุภณัฐ นาคฤทธิ์ | `@zinoka1412` | หัวหน้ากลุ่ม / พัฒนาหน้าแรก (`index.html`) | `feature-home` |
-| 2 | พราวพรรณราย วุ่นแสง | `[รอเพิ่ม Username]` | พัฒนาหน้าข้อมูลหลักสูตร (`course.html`) | `feature-course` |
-| 3 | สุขณัฏฐา รักตะสิงห์ | `[รอเพิ่ม Username]` | พัฒนาหน้ากิจกรรม/ข่าวสาร (`activities.html`) | `feature-activities` |
-| 4 | บุญทวี สุขเสน | `[รอเพิ่ม Username]` | ทดสอบระบบและจัดทำ `README.md` | `test-website` |
-| 5 | ชาคริต ชูชุมศรี | `[รอเพิ่ม Username]` | พัฒนาหน้าติดต่อแผนกวิชา (`contact.html`) | `feature-contact` |
-
-## รายการตรวจสอบและทดสอบระบบ (Checklist)
-- [x] ตรวจสอบโครงสร้าง Repository และ Branch ทั้ง 5 สาย (`feature-home`, `feature-course`, `feature-activities`, `test-website`, `feature-contact`)
-- [ ] ทดสอบลิงก์เมนูนำทางระหว่าง `index.html`, `course.html`, `activities.html`, `contact.html`
-- [ ] ตรวจสอบการแสดงผลบนหน้าจอขนาดปกติและมือถือ (Responsive)
-- [ ] อัปเดต GitHub Username ของสมาชิกทุกคนให้ครบถ้วน
+| 2 | พราวพรรณราย วุ่นแสง | `@68219010005-dotcom` | พัฒนาหน้าข้อมูลหลักสูตร (`course.html`) | `feature-course` |
+| 3 | สุขณัฏฐา รักตะสิงห์ | `@68219010010-ux` | พัฒนาหน้ากิจกรรม/ข่าวสาร (`activities.html`) | `feature-activities` |
+| 4 | บุญทวี สุขเสน | `@Buntawe-suksen-68201050010` | ทดสอบระบบและจัดทำ `README.md` | `test-website` |
+| 5 | ชาคริต ชูชุมศรี | `@68219010003-art` | พัฒนาหน้าติดต่อแผนกวิชา (`contact.html`) | `feature-contact` |
