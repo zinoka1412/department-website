@@ -32,3 +32,9 @@
 | 3 | สุขณัฏฐา รักตะสิงห์ | `[รอเพิ่ม Username]` | พัฒนาหน้ากิจกรรม/ข่าวสาร (`activities.html`) | `feature-activities` |
 | 4 | บุญทวี สุขเสน | `[รอเพิ่ม Username]` | ทดสอบระบบและจัดทำ `README.md` | `test-website` |
 | 5 | ชาคริต ชูชุมศรี | `[รอเพิ่ม Username]` | พัฒนาหน้าติดต่อแผนกวิชา (`contact.html`) | `feature-contact` |
+
+## รายการตรวจสอบและทดสอบระบบ (Checklist)
+- [x] ตรวจสอบโครงสร้าง Repository และ Branch ทั้ง 5 สาย (`feature-home`, `feature-course`, `feature-activities`, `test-website`, `feature-contact`)
+- [ ] ทดสอบลิงก์เมนูนำทางระหว่าง `index.html`, `course.html`, `activities.html`, `contact.html`
+- [ ] ตรวจสอบการแสดงผลบนหน้าจอขนาดปกติและมือถือ (Responsive)
+- [ ] อัปเดต GitHub Username ของสมาชิกทุกคนให้ครบถ้วน
